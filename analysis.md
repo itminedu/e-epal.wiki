@@ -8,12 +8,10 @@
 ## Αρχιτεκτονική Συστήματος 
 
 ### Διάγραμμα BPMN
+*[diagram.bpmn](/uploads/ad6111bd7ba0e2a70ea0307d12f1898d/diagram_3_.bpmn)
+*[diagram.svg](/uploads/924af9a598eca018af5fe574a6b014aa/diagram-4.svg)
 
-
-* [diagram-3.svg](/uploads/921094198044c24e2245799792dd634d/diagram-3.svg)
-* [diagram_3_.bpmn](/uploads/8f724db36ad440145950039d74a5949b/diagram_3_.bpmn)
-
-![Διάγραμμα BPMN](/uploads/921094198044c24e2245799792dd634d/diagram-3.svg)
+![Διάγραμμα BPMN](/uploads/924af9a598eca018af5fe574a6b014aa/diagram-4.svg)
 
 
 ### Ροές Δεδομένων
