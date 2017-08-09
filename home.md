@@ -10,6 +10,8 @@
 
 * [Τεχνολογίες στις οποίες αναπτύχθηκε η υπηρεσία](https://git.minedu.gov.gr/itminedu/e-epal/wikis/technology)
 
+* [Οδηγίες εγκατάστασης](https://git.minedu.gov.gr/itminedu/e-epal/wikis/installation)
+
 ## Τεκμηρίωση 
 
 Όλα τα σχετικά έγγραφα που αφορούν τη λειτουργία της υπηρεσίας είναι [διαθέσιμα και από τον επίσημο ιστότοπο](https://e-epal.minedu.gov.gr). 
